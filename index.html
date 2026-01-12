@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Dummy Ballot Unit</title>
+<style>
+body {
+    background:#ddd;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.evm-wrapper{
+    width:1000px;
+    margin:-10px;
+    display:flex;
+    justify-content:space-between;
+}
+.machine{
+    width:450px;
+    background:#fff;
+    border:7px solid #f2f2f2;
+}
+.header{
+    display:flex;
+    justify-content:flex-end; /* only right side Ready visible */
+    align-items:center;
+    padding:8px 14px;
+    border-bottom:2px solid #000;
+    font-size:18px;
+}
+.ready{
+    display:flex;
+    align-items:center;
+    gap:6px;
+}
+.green{
+    width:14px;
+    height:14px;
+    background:#00ff00;
+    border-radius:50%;
+    box-shadow: 0 0 6px #00ff00, 0 0 12px #00ff00, inset 0 0 6px #009900;
+}
+.title{
+    font-weight:bold;
+    margin-right:auto;
+    margin-left:20px;
+}
+.section{
+    border-top:2px solid #000;
+}
+.section-title{
+    font-weight:bold;
+    padding:6px 8px;
+    border-bottom:1px solid #000;
+}
+.white{background:#fff;}
+.pink{background:#e6b3b3;}
+.yellow{background:#f2f29a;}
+.blue{background:#2aa6c9;}
+.row{
+    display:flex;
+    align-items:center;
+    height:60px;
+    border-bottom:1px solid #000;
+    font-size:15px;
+}
+.num{ width:38px; text-align:center; font-weight:bold; }
+.name{ flex:1; padding-left:10px; font-size:20px; }
+.symbol{ width:45px; text-align:center; font-size:35px; }
+.arrow{
+    width:30px;
+    text-align:center;
+    color:red;
+    font-size:30px;
+}
+.arrow.active{
+    text-shadow: 0 0 12px red;
+}
+.btn{
+    width:42px; height:22px;
+    background:#1f5fd1;
+    border-radius:12px;
+    border:2px solid #000;
+    cursor:pointer;
+}
+.btn:disabled{
+    background:#777;
+    cursor:not-allowed;
+}
+.footer{
+    text-align:right;
+    font-size:12px;
+    padding:6px 8px;
+    font-weight:bold;
+}
+</style>
+</head>
+<body>
+
+<div class="evm-wrapper">
+
+<!-- LEFT MACHINE -->
+<div class="machine">
+    <div class="header">
+        <div class="title">Dummy Ballot Unit</div>
+        <div class="ready"><div class="green"></div>Ready</div>
+    </div>
+
+    <!-- SECTION A -->
+    <div class="section white" data-sec="A">
+        <div class="section-title">Ward No.04 (A)</div>
+        <div class="row"><div class="num">१</div><div class="name"></div><div class="symbol"></div><div class="arrow">←</div><button class="btn"></button></div>
+        <div class="row"><div class="num">२</div><div class="name">इरम अंसारी (बबलू भाई)</div><div class="symbol">🚲</div><div class="arrow">←</div><button class="btn"></button></div>
+        <div class="row"><div class="num">३</div><div class="name"></div><div class="symbol"></div><div class="arrow">←</div><button class="btn"></button></div>
+        <div class="row"><div class="num">४</div><div class="name"></div><div class="symbol"></div><div class="arrow">←</div><button class="btn"></button></div>
+        <div class="row"><div class="num">५</div><div class="name"></div><div class="symbol"></div><div class="arrow">←</div><button class="btn"></button></div>
+    </div>
+
+    <!-- SECTION B -->
+    <div class="section pink" data-sec="B">
+        <div class="section-title">Ward No.04 (B)</div>
+        <div class="row"><div class="num">१</div><div class="name"></div><div class="symbol"></div><div class="arrow">←</div><button class="btn"></button></div>
+        <div class="row"><div class="num">२</div><div class="name"></div><div class="symbol"></div><div class="arrow">←</div><button class="btn"></button></div>
+        <div class="row"><div class="num">३</div><div class="name">शममा आदिल (गोल्डन) अन्सारी</div><div class="symbol">🚲</div><div class="arrow">←</div><button class="btn"></button></div>
+        <div class="row"><div class="num">४</div><div class="name"></div><div class="symbol"></div><div class="arrow">←</div><button class="btn"></button></div>
+        <div class="row"><div class="num">५</div><div class="name"></div><div class="symbol"></div><div class="arrow">←</div><button class="btn"></button></div>
+    </div>
+
+    <div class="footer">
+        Created by Munaf Ansari<br>From Golden
+    </div>
+</div>
+
+<!-- RIGHT MACHINE -->
+<div class="machine">
+    <div class="header">
+        <div class="title">Dummy Ballot Unit</div>
+        <div class="ready"><div class="green"></div>Ready</div>
+    </div>
+
+    <!-- SECTION C -->
+    <div class="section yellow" data-sec="C">
+        <div class="section-title">Ward No.04 (C)</div>
+        <div class="row"><div class="num">१</div><div class="name"></div><div class="symbol"></div><div class="arrow">←</div><button class="btn"></button></div>
+        <div class="row"><div class="num">२</div><div class="name">आमीर अहमद हुसेन सिद्दीकी</div><div class="symbol">🚲</div><div class="arrow">←</div><button class="btn"></button></div>
+        <div class="row"><div class="num">३</div><div class="name"></div><div class="symbol"></div><div class="arrow">←</div><button class="btn"></button></div>
+        <div class="row"><div class="num">४</div><div class="name"></div><div class="symbol"></div><div class="arrow">←</div><button class="btn"></button></div>
+        <div class="row"><div class="num">५</div><div class="name"></div><div class="symbol"></div><div class="arrow">←</div><button class="btn"></button></div>
+    </div>
+
+    <!-- SECTION D -->
+    <div class="section blue" data-sec="D">
+        <div class="section-title">Ward No.04 (D)</div>
+        <div class="row"><div class="num">१</div><div class="name"></div><div class="symbol"></div><div class="arrow">←</div><button class="btn"></button></div>
+        <div class="row"><div class="num">२</div><div class="name">अरुण रामचंद्र राऊत</div><div class="symbol">🚲</div><div class="arrow">←</div><button class="btn"></button></div>
+        <div class="row"><div class="num">३</div><div class="name"></div><div class="symbol"></div><div class="arrow">←</div><button class="btn"></button></div>
+        <div class="row"><div class="num">४</div><div class="name"></div><div class="symbol"></div><div class="arrow">←</div><button class="btn"></button></div>
+        <div class="row"><div class="num">५</div><div class="name"></div><div class="symbol"></div><div class="arrow">←</div><button class="btn"></button></div>
+    </div>
+
+    <div class="footer">
+        Created by Munaf Ansari<br>From Golden
+    </div>
+</div>
+
+</div>
+
+<script>
+let pressCount = 0;
+const beep = new Audio("https://actions.google.com/sounds/v1/alarms/beep_short.ogg");
+const buzzer = new Audio("https://actions.google.com/sounds/v1/alarms/alarm_clock.ogg");
+
+document.querySelectorAll(".section").forEach(section=>{
+    const btns = section.querySelectorAll(".btn");
+    btns.forEach(btn=>{
+        btn.onclick = ()=>{
+            // disable all buttons in section
+            btns.forEach(b=>b.disabled=true);
+
+            // arrow glow
+            const arrow = btn.parentElement.querySelector(".arrow");
+            arrow.classList.add("active");
+
+            pressCount++;
+
+            if(pressCount < 4){
+                // normal beep for 3 seconds
+                beep.currentTime = 0;
+                beep.play();
+                setTimeout(()=>{
+                    beep.pause();
+                    arrow.classList.remove("active");
+                },1000);
+            } else {
+                // 4th press - buzzer for 3 seconds
+                buzzer.currentTime = 0;
+                buzzer.play();
+                setTimeout(()=>{
+                    buzzer.pause();
+                    arrow.classList.remove("active");
+                },3000);
+            }
+        }
+    });
+});
+</script>
+
+</body>
+</html>
